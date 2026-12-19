@@ -1,0 +1,5 @@
+metode,Q1_botol_bangku,Q2_beruang_plaspen,Q3_botol_meja,Q4_hellokitty_meja,total_suara,persentase
+Alpha Blend,2,7,9,7,25,39.06%
+Alpha + Lab Harm,7,6,7,9,29,45.31%
+Laplacian (L=5),4,1,0,0,5,7.81%
+Laplacian + Lab Harm,3,2,0,0,5,7.81%

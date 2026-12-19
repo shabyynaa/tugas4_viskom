@@ -1,0 +1,17 @@
+question,pair,option,method
+Q1,pair1_botol_to_bangku_GT,A,Laplacian (L=5)
+Q1,pair1_botol_to_bangku_GT,B,Alpha + Lab Harm
+Q1,pair1_botol_to_bangku_GT,C,Laplacian + Lab Harm
+Q1,pair1_botol_to_bangku_GT,D,Alpha Blend
+Q2,pair2_beruang_to_plaspen,A,Laplacian + Lab Harm
+Q2,pair2_beruang_to_plaspen,B,Laplacian (L=5)
+Q2,pair2_beruang_to_plaspen,C,Alpha Blend
+Q2,pair2_beruang_to_plaspen,D,Alpha + Lab Harm
+Q3,pair4_botol_redup_to_mejabelajar,A,Alpha + Lab Harm
+Q3,pair4_botol_redup_to_mejabelajar,B,Laplacian + Lab Harm
+Q3,pair4_botol_redup_to_mejabelajar,C,Laplacian (L=5)
+Q3,pair4_botol_redup_to_mejabelajar,D,Alpha Blend
+Q4,pair5_hellokitty_to_meja_redup,A,Alpha + Lab Harm
+Q4,pair5_hellokitty_to_meja_redup,B,Laplacian (L=5)
+Q4,pair5_hellokitty_to_meja_redup,C,Alpha Blend
+Q4,pair5_hellokitty_to_meja_redup,D,Laplacian + Lab Harm

@@ -1,0 +1,17 @@
+responden,Q1_pilihan,Q2_pilihan,Q3_pilihan,Q4_pilihan,Q1_metode,Q2_metode,Q3_metode,Q4_metode
+Fasel,B,C,D,A,Alpha + Lab Harm,Alpha Blend,Alpha Blend,Alpha + Lab Harm
+Umar,B,C,D,A,Alpha + Lab Harm,Alpha Blend,Alpha Blend,Alpha + Lab Harm
+Henry,A,C,A,A,Laplacian (L=5),Alpha Blend,Alpha + Lab Harm,Alpha + Lab Harm
+Pai,B,B,D,C,Alpha + Lab Harm,Laplacian (L=5),Alpha Blend,Alpha Blend
+Fathur,D,D,D,C,Alpha Blend,Alpha + Lab Harm,Alpha Blend,Alpha Blend
+Royan,B,A,A,A,Alpha + Lab Harm,Laplacian + Lab Harm,Alpha + Lab Harm,Alpha + Lab Harm
+Faras,C,C,A,A,Laplacian + Lab Harm,Alpha Blend,Alpha + Lab Harm,Alpha + Lab Harm
+Ustu,B,D,D,C,Alpha + Lab Harm,Alpha + Lab Harm,Alpha Blend,Alpha Blend
+Kay,A,D,D,C,Laplacian (L=5),Alpha + Lab Harm,Alpha Blend,Alpha Blend
+Bel,A,A,A,A,Laplacian (L=5),Laplacian + Lab Harm,Alpha + Lab Harm,Alpha + Lab Harm
+Mape,A,C,D,A,Laplacian (L=5),Alpha Blend,Alpha Blend,Alpha + Lab Harm
+Ajan,C,D,D,C,Laplacian + Lab Harm,Alpha + Lab Harm,Alpha Blend,Alpha Blend
+Adit,D,C,A,A,Alpha Blend,Alpha Blend,Alpha + Lab Harm,Alpha + Lab Harm
+Banun,B,C,D,C,Alpha + Lab Harm,Alpha Blend,Alpha Blend,Alpha Blend
+Mum,B,D,A,C,Alpha + Lab Harm,Alpha + Lab Harm,Alpha + Lab Harm,Alpha Blend
+Sitam,C,D,A,A,Laplacian + Lab Harm,Alpha + Lab Harm,Alpha + Lab Harm,Alpha + Lab Harm
