@@ -121,7 +121,19 @@ def get_lpips_model():
     """Memuat model LPIPS jika torch & lpips tersedia; jika tidak, kembalikan None."""
     try:
         import lpips
-        return lpips.LPIPS(net="alex")
+        import torch
+
+        orig_load = torch.load
+
+        def _compat_load(*args, **kwargs):
+            kwargs.setdefault("weights_only", False)
+            return orig_load(*args, **kwargs)
+
+        torch.load = _compat_load
+        try:
+            return lpips.LPIPS(net="alex")
+        finally:
+            torch.load = orig_load
     except Exception:
         return None
 
@@ -654,7 +666,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--scale", type=float, default=0.35, help="Skala tinggi objek terhadap tinggi BG")
     parser.add_argument("--cx", type=float, default=0.50, help="Posisi pusat X objek [0..1]")
     parser.add_argument("--cy", type=float, default=0.50, help="Posisi pusat Y objek [0..1]")
-    parser.add_argument("--max-side", type=int, default=800, help="Batas sisi terpanjang untuk percepatan proses")
+    parser.add_argument("--max-side", type=int, default=640, help="Batas sisi terpanjang untuk percepatan proses")
     return parser.parse_args()
 
 
